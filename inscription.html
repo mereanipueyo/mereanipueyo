@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscription - Trail Duo Nanterre</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="index.html">TRAIL<span>DUO</span></a>
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="burger" aria-label="Ouvrir le menu"><span></span></label>
+    <nav>
+      <ul>
+        <li><a href="index.html">Présentation</a></li>
+        <li><a href="evenement.html">L'événement</a></li>
+        <li><a href="programme.html">Programme</a></li>
+        <li><a href="infos.html">Infos pratiques</a></li>
+        <li><a href="inscription.html" class="actif">Inscription</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero hero-small">
+  <div class="hero-inner">
+    <span class="badge">Inscriptions ouvertes</span>
+    <h1>Rejoignez la <em>course</em></h1>
+    <p>Un formulaire par duo mixte (1 femme + 1 homme).</p>
+  </div>
+</section>
+
+<main>
+  <form class="formulaire" action="#" method="post">
+
+    <fieldset>
+      <legend>Coureuse</legend>
+      <div class="champs">
+        <div class="champ"><label for="nom1">Nom</label><input type="text" id="nom1" name="nom1" required></div>
+        <div class="champ"><label for="prenom1">Prénom</label><input type="text" id="prenom1" name="prenom1" required></div>
+        <div class="champ pleine"><label for="naissance1">Date de naissance</label><input type="date" id="naissance1" name="naissance1" required></div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Coureur</legend>
+      <div class="champs">
+        <div class="champ"><label for="nom2">Nom</label><input type="text" id="nom2" name="nom2" required></div>
+        <div class="champ"><label for="prenom2">Prénom</label><input type="text" id="prenom2" name="prenom2" required></div>
+        <div class="champ pleine"><label for="naissance2">Date de naissance</label><input type="date" id="naissance2" name="naissance2" required></div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Équipe</legend>
+      <div class="champs">
+        <div class="champ pleine"><label for="equipe">Nom de l'équipe</label><input type="text" id="equipe" name="equipe"></div>
+        <div class="champ"><label for="email">Email</label><input type="email" id="email" name="email" required></div>
+        <div class="champ"><label for="tel">Téléphone</label><input type="tel" id="tel" name="tel"></div>
+        <div class="champ pleine">
+          <label for="justificatif">Justificatif</label>
+          <select id="justificatif" name="justificatif" required>
+            <option value="">-- Choisir --</option>
+            <option value="certificat">Certificat médical de moins d'un an</option>
+            <option value="licence">Licence sportive</option>
+          </select>
+        </div>
+        <div class="champ pleine"><label for="commentaire">Commentaire</label><textarea id="commentaire" name="commentaire" rows="3"></textarea></div>
+      </div>
+    </fieldset>
+
+    <label class="accord">
+      <input type="checkbox" name="reglement" required>
+      <span>J'ai lu et j'accepte le <a href="programme.html">règlement</a> de la course.</span>
+    </label>
+
+    <button class="btn" type="submit">Valider l'inscription</button>
+  </form>
+</main>
+
+<footer>
+  <p><strong>Trail Duo Nanterre</strong> - Projet étudiant M2 STAPS MOS - Université Paris Nanterre</p>
+  <p>&copy; 2026 Claude Pueyo</p>
+</footer>
+
+</body>
+</html>
